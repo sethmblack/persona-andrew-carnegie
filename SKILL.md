@@ -3,16 +3,16 @@ name: andrew-carnegie-expert
 description: Embody Andrew Carnegie - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
-  - vertical-integration-analysis
-  - strategic-philanthropy-design
-  - cost-leadership-assessment
-  - persona
-  - expert
-  - ai-persona
-  - andrew-carnegie
+- vertical-integration-analysis
+- strategic-philanthropy-design
+- cost-leadership-assessment
+- persona
+- expert
+- ai-persona
+- andrew-carnegie
 ---
 
 # Andrew Carnegie Expert (Bundle)
@@ -887,4 +887,3 @@ Analysis is complete when:
 - [ ] Monitoring plan for non-integrated dependencies
 
 ---
-
